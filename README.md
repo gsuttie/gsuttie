@@ -11,6 +11,7 @@ I design and run Azure platforms for a living, and I spend the rest of my time t
 
 | Project | What it does |
 |---|---|
+| [**Agent Skills**](https://gregorsuttie.github.io/) | Agent Skills you can download and reuse |
 | [**Azure Release Radar**](https://claude.ai/artifact/8bLzeAkn5B86tBvKgQVQTi) | Daily-refreshed dashboard of what's new in Azure, so you never miss a service update again |
 | [**Bicep Release Radar**](https://claude.ai/artifact/6MFTYrXUs2KWXsFhiNRPfn) | Tracks every Bicep release and what changed — handy if you write IaC for a living |
 | [**AzureResources**](https://github.com/gsuttie/AzureResources) | Free Azure study guides, exam prep and learning resources · ⭐ 165+ |
