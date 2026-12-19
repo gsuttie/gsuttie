@@ -15,11 +15,20 @@ I design and run Azure platforms for a living, and I spend the rest of my time t
 | [**Azure Release Radar**](https://claude.ai/artifact/8bLzeAkn5B86tBvKgQVQTi) | Daily-refreshed dashboard of what's new in Azure, so you never miss a service update again |
 | [**Bicep Release Radar**](https://claude.ai/artifact/6MFTYrXUs2KWXsFhiNRPfn) | Tracks every Bicep release and what changed — handy if you write IaC for a living |
 | [**AzureResources**](https://github.com/gsuttie/AzureResources) | Free Azure study guides, exam prep and learning resources · ⭐ 165+ |
+
+---
+
+## 🛠️Check out https://gregorsuttie.github.io/ratemy/ for more
+
+| Project | What it does |
+|---|---|
 | [**Rate My WAF**](https://github.com/gsuttie/ratemywaf) | Scores your Azure Web Application Firewall config and tells you what to fix |
 | [**Rate My AzureSQLSetup**](https://github.com/gsuttie/RateMyAzureSQLSetup) | Scores your Azure SQL Setup and tells you what to fix |
 | [**Rate My AzureBackups**](https://github.com/gsuttie/RateMyAzureBackups) | Scores your Azure Backups and tells you what to fix |
 | [**Rate My AzureSubscriptions**](https://github.com/gsuttie/ratemyAzureSubscriptions) | Scores your Azure Subscriptions and tells you what to fix |
 | [**Azure Resource Graph Examples**](https://github.com/gsuttie/AzureResourceGraphExamples) | Ready-to-use Resource Graph queries and dashboards for seeing across your estate |
+
+
 
 ---
 
