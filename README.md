@@ -32,14 +32,14 @@ Eight free, read-only tools, released under the MIT licence, that scan your Azur
 
 | Tool | What it grades |
 |---|---|
-| [**RateMyWAF**](https://github.com/gsuttie/ratemywaf) | Azure WAF posture across Front Door and Application Gateway |
-| [**RateMyAzureFirewall**](https://github.com/gsuttie/RateMyAzureFirewall) | Azure Firewall in hub networks and Virtual WAN secured hubs |
-| [**RateMyAzureSQLSetup**](https://github.com/gsuttie/RateMyAzureSQLSetup) | Azure SQL databases and managed instances, including backups |
-| [**RateMyAzureBackups**](https://github.com/gsuttie/RateMyAzureBackups) | Recovery Services vaults, Backup vaults, and unprotected VMs |
-| [**RateMyAzureDR**](https://github.com/gsuttie/RateMyAzureDR) | Disaster recovery across subscriptions, including Site Recovery |
-| [**RateMyKeyVault**](https://github.com/gsuttie/RateMyKeyVault) | Key Vault access, network exposure, expiry, and audit logging |
-| [**RateMyAzureSubscriptions**](https://github.com/gsuttie/ratemyAzureSubscriptions) | Subscription posture against Microsoft best practices |
-| [**RateMyGitHubEnterprise**](https://github.com/gsuttie/RateMyGitHubEnterprise) | GitHub Enterprise organisations, SSO, and repository controls |
+| [**rateMyWAF**](https://github.com/gsuttie/ratemywaf) | Azure WAF posture across Front Door and Application Gateway |
+| [**rateMyAzureFirewall**](https://github.com/gsuttie/RateMyAzureFirewall) | Azure Firewall in hub networks and Virtual WAN secured hubs |
+| [**rateMyAzureSQLSetup**](https://github.com/gsuttie/RateMyAzureSQLSetup) | Azure SQL databases and managed instances, including backups |
+| [**rateMyAzureBackups**](https://github.com/gsuttie/RateMyAzureBackups) | Recovery Services vaults, Backup vaults, and unprotected VMs |
+| [**rateMyAzureDR**](https://github.com/gsuttie/RateMyAzureDR) | Disaster recovery across subscriptions, including Site Recovery |
+| [**rateMyKeyVault**](https://github.com/gsuttie/RateMyKeyVault) | Key Vault access, network exposure, expiry, and audit logging |
+| [**rateMyAzureSubscriptions**](https://github.com/gsuttie/ratemyAzureSubscriptions) | Subscription posture against Microsoft best practices |
+| [**rateMyGitHubEnterprise**](https://github.com/gsuttie/RateMyGitHubEnterprise) | GitHub Enterprise organisations, SSO, and repository controls |
 
 ---
 
