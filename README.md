@@ -1,17 +1,14 @@
 # Gregor Suttie
 
-Hiya, I'm Gregor Suttie
+**8x Microsoft Azure MVP · AI, Azure & GitHub · Creator of the [RateMy tools](https://gregorsuttie.github.io/ratemy/) · Founder of [Festive Tech Calendar](https://festivetechcalendar.com/)**
 
-8x Microsoft Azure MVP | AI, Azure & GitHub | Creator of the RateMy tools | Festive Tech Calendar founder
-
-Newsletter name: Gregor's AI, Azure & GitHub Newsletter
-Newsletter tagline: One email a month on GitHub security, AI agents and Azure operations, plus the fixes behind your RateMy grades.
+Senior Azure & AI Architect based in Glasgow. I build open-source tools and practical guides for teams running AI agents, GitHub security, and Azure in production.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gregor%20Suttie-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gregorsuttie/)
 [![X](https://img.shields.io/badge/X-@gregor__suttie-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/gregor_suttie)
 [![YouTube](https://img.shields.io/badge/YouTube-GregorSuttie-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@GregorSuttie)
 [![TikTok](https://img.shields.io/badge/TikTok-@gregorsuttie-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@gregorsuttie)
-[![Newsletter](https://img.shields.io/badge/Newsletter-Azure%20Greg-FF6719?style=for-the-badge&logoColor=white)](https://gregors-newsletter.beehiiv.com/)
+[![Newsletter](https://img.shields.io/badge/Newsletter-Monthly-FF6719?style=for-the-badge&logoColor=white)](https://gregors-newsletter.beehiiv.com/)
 [![Blog](https://img.shields.io/badge/Blog-gregorsuttie.com-FF5722?style=for-the-badge&logo=rss&logoColor=white)](https://gregorsuttie.com)
 [![Azure MVP](https://img.shields.io/badge/Microsoft-Azure%20MVP-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://mvp.microsoft.com/en-us/PublicProfile/5003451?fullName=Gregor%20Suttie)
 [![GitHub](https://img.shields.io/badge/GitHub-gsuttie-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gsuttie)
@@ -71,8 +68,8 @@ Eight free, read-only tools, released under the MIT licence, that scan your Azur
 Notes on GitHub, Azure, and AI live on the blog, with shorter updates on video and in the newsletter.
 
 - **Blog:** [gregorsuttie.com](https://gregorsuttie.com) - GitHub security, Azure operations, Copilot, and RateMy write-ups
-- **Newsletter:** [Azure Gregs NewsLetter](https://gregors-newsletter.beehiiv.com/) - everything Azure and anything else in between
-- **YouTube:** [Gregor Suttie (Azure Greg)](https://www.youtube.com/@GregorSuttie) - live streams, exam content, and Azure walkthroughs
+- **Newsletter:** [Gregor's AI, Azure & GitHub Newsletter](https://gregors-newsletter.beehiiv.com/) - one email a month on GitHub security, AI agents, and Azure operations, plus the fixes behind your RateMy grades
+- **YouTube:** [Gregor Suttie | Azure Greg](https://www.youtube.com/@GregorSuttie) - Shorts and walkthroughs on GitHub security, Copilot, Azure updates, and RateMy demos
 - **YouTube Shorts:** [Azure and GitHub playlist](https://www.youtube.com/playlist?list=PLQ_28XlPHRKY)
 - **TikTok:** [@gregorsuttie](https://www.tiktok.com/@gregorsuttie)
 - **X:** [@gregor_suttie](https://x.com/gregor_suttie)
