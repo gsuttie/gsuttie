@@ -1,10 +1,11 @@
 # Gregor Suttie
 
-Hiya, I'm Gregor 👋 (aka Azure Greg)
+Hiya, I'm Gregor Suttie
 
-**Senior Azure & AI Architect** at Intercept · **8x Microsoft Azure MVP** · Glasgow, Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿
+8x Microsoft Azure MVP | AI, Azure & GitHub | Creator of the RateMy tools | Festive Tech Calendar founder
 
-I design and run Azure platforms for a living, and I spend the rest of my time making **Azure**, **AI**, and **GitHub** easier for everyone else - through open source, community events, and tools that save people from reading release notes. Fundamentals first; shiny things second.
+Newsletter name: Gregor's AI, Azure & GitHub Newsletter
+Newsletter tagline: One email a month on GitHub security, AI agents and Azure operations, plus the fixes behind your RateMy grades.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gregor%20Suttie-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gregorsuttie/)
 [![X](https://img.shields.io/badge/X-@gregor__suttie-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/gregor_suttie)
