@@ -25,7 +25,7 @@ Senior Azure & AI Architect based in Glasgow. I build open-source tools and prac
 
 ## RateMy tools
 
-Eight free, read-only tools, released under the MIT licence, that scan your Azure and GitHub setup, grade resources from A to F, and show the change that lifts each grade. Start at the [RateMy hub](https://gregorsuttie.github.io/ratemy/).
+Nine free, read-only tools, released under the MIT licence, that scan your Azure and GitHub setup, grade resources from A to F, and show the change that lifts each grade. Start at the [RateMy hub](https://gregorsuttie.github.io/ratemy/).
 
 | Tool | What it grades |
 |---|---|
@@ -37,6 +37,7 @@ Eight free, read-only tools, released under the MIT licence, that scan your Azur
 | [**rateMyKeyVault**](https://github.com/gsuttie/RateMyKeyVault) | Key Vault access, network exposure, expiry, and audit logging |
 | [**rateMyAzureSubscriptions**](https://github.com/gsuttie/ratemyAzureSubscriptions) | Subscription posture against Microsoft best practices |
 | [**rateMyGitHubEnterprise**](https://github.com/gsuttie/RateMyGitHubEnterprise) | GitHub Enterprise organisations, SSO, and repository controls |
+| [**rateMyAzureSecurity**](https://github.com/gsuttie/ratemyazuresecurity) | Internet exposure paths, edge WAFs, hub topology, data services, and Defender for Cloud |
 
 ---
 
