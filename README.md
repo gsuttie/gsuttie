@@ -85,6 +85,16 @@ Notes on GitHub, Azure, and AI live on the blog, with shorter updates on video a
 
 ---
 
+## Certifications
+
+14 active Microsoft Azure and GitHub certifications.
+
+<p align="center">
+  <img src="assets/azure-github-certifications-dark.png" alt="Gregor Suttie's Microsoft Azure and GitHub certifications: 12 Azure badges from Fundamentals through Azure Solutions Architect Expert and DevOps Engineer Expert, plus GitHub Copilot (GH-300) and GitHub Advanced Security (GH-500)" width="760">
+</p>
+
+---
+
 ## Ask me about
 
 - Azure landing zones, governance, security, and platform design
