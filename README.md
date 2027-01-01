@@ -15,6 +15,22 @@ Senior Azure & AI Architect based in Glasgow. I build open-source tools and prac
 
 ---
 
+### 📺 Latest on YouTube
+
+Shorts and walkthroughs on GitHub security, Copilot, Azure, and RateMy demos.
+
+<!-- YOUTUBE:START -->
+- [Deleted a leaked token? Why GitHub's alert stays open | Azure Greg #Shorts](https://www.youtube.com/shorts/yJo3NAaxOl8)
+- [Testing Azure Zone Failures with Chaos Studio | Azure Greg](https://www.youtube.com/watch?v=-d5OVj9W0_0)
+- [Owner on Azure but can't read blobs? Here's why | Azure Greg #Shorts](https://www.youtube.com/shorts/kntFIKgbqww)
+- [GitHub CLI: switch to expiring tokens with gh auth login | Azure Greg #Shorts](https://www.youtube.com/shorts/S6sBySRI_ig)
+- [How I Use Grok Bot - My AI Team of Bots #Shorts](https://www.youtube.com/shorts/7DmVGyU_-PQ)
+<!-- YOUTUBE:END -->
+
+[![Subscribe on YouTube](https://img.shields.io/badge/YouTube-Subscribe-red?logo=youtube)](https://www.youtube.com/@GregorSuttie?sub_confirmation=1)
+
+---
+
 ## Focus
 
 - **Microsoft Azure** - landing zones, governance, security, platform design, and running estates day to day
